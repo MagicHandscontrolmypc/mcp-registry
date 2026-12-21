@@ -1,0 +1,17 @@
+name: magic-hands
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - automation
+    - remote
+about:
+  title: Magic Hands
+  description: Control your PC and Android phone. Lets the AI see the screen, click, type and run commands on your own paired Windows, Mac or Linux computer and Android phone.
+  icon: https://raw.githubusercontent.com/Getmagichands/magic-hands/main/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://magic-hands-public-mcp.vercel.app/mcp
